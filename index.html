@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Wyłączenie pamięci podręcznej (Cache), aby telefony zawsze pobierały nowy adres -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>Kto tu myśli — przekierowanie</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #070b14;
+      color: #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 20px;
+    }
+    a {
+      margin-top: 16px;
+      padding: 12px 24px;
+      background: #0284c7;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+  </style>
+  <script>
+    // TUTAJ WPISUJESZ AKTUALNY ADRES TUNELU PRZED POKAZEM (z końcówką /audience)
+    const TARGET_URL = "https://twoj-aktualny-tunel.lhr.life/audience";
+
+    window.location.replace(TARGET_URL);
+  </script>
+</head>
+<body>
+  <p>Przekierowywanie do eksperymentu „Kto tu myśli?”...</p>
+  <a id="fallbackLink" href="#">Kliknij tutaj, jeśli strona nie otworzyła się automatycznie</a>
+  <script>
+    document.getElementById("fallbackLink").href = TARGET_URL;
+  </script>
+</body>
+</html>
